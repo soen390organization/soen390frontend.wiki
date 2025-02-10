@@ -4,9 +4,7 @@ This page showcases the **end-to-end acceptance tests** for our system, includin
 
 ## User Stories & Acceptance Tests
 
-### [#28](https://github.com/soen390organization/soen390frontend/issues/28): As a user, I want to see the directions on the map, so I can follow the route visually. 
-**Links to [AT-28](https://github.com/soen390organization/soen390frontend/issues/76)**  
-![US-1 Test](./gifs/US-1.gif)
+## Sprint 2
 
 ### [#29](https://github.com/soen390organization/soen390frontend/issues/29): As a user, I want to use my current location as the starting point so I don't have to enter it manually.
 **Links to [AT-29](https://github.com/soen390organization/soen390frontend/issues/75)**  
@@ -23,3 +21,10 @@ This page showcases the **end-to-end acceptance tests** for our system, includin
 ### [#32](https://github.com/soen390organization/soen390frontend/issues/32) As a user, I want to toggle between SGW and Loyola campus maps, so I can view both campuses with ease.
 **Links to [AT-32](https://github.com/soen390organization/soen390frontend/issues/79)**  
 ![US-5 Test](./gifs/US-5.gif)
+
+***
+
+## Sprint 3
+### [#28](https://github.com/soen390organization/soen390frontend/issues/28): As a user, I want to see the directions on the map, so I can follow the route visually. 
+**Links to [AT-28](https://github.com/soen390organization/soen390frontend/issues/76)**  
+![US-1 Test](./gifs/US-1.gif)
