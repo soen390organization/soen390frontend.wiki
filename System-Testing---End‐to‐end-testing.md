@@ -1,6 +1,8 @@
-# Acceptance Tests GIFs
+# Acceptance Tests
 
 This page showcases the **end-to-end acceptance tests** for our system, including **user stories**, their **acceptance criteria**, and a **Cypress test recording** demonstrating each feature in action.
+
+_NOTE: ALLOW A FEW SECONDS FOR THE PAGE TO LOAD THE ASSETS_
 
 ## User Stories & Acceptance Tests
 
