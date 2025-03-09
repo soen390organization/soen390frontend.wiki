@@ -28,6 +28,7 @@ This page showcases the **end-to-end acceptance tests** for our system, includin
 ***
 
 ## Sprint 3
-### [#28](https://github.com/soen390organization/soen390frontend/issues/28): As a user, I want to see the directions on the map, so I can follow the route visually. 
-**Links to [AT-28](https://github.com/soen390organization/soen390frontend/issues/76)**  
-![US-1 Test](./gifs/US-1.gif)
+### [#11](https://github.com/soen390organization/soen390frontend/issues/11): As a user, I want to distinguish campus buildings from city buildings, so I don't get confused. 
+**Links to [AT-11]()**  
+https://github.com/user-attachments/assets/6b63a152-5e0f-4542-bdc8-01779118eb1c
+
