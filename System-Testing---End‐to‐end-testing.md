@@ -28,6 +28,7 @@ This page showcases the **end-to-end acceptance tests** for our system, includin
 ***
 
 ## Sprint 3
+
 ### [#11](https://github.com/soen390organization/soen390frontend/issues/11): As a user, I want to distinguish campus buildings from city buildings, so I don't get confused. 
 **Links to [AT-11](): Empty**  
 
@@ -38,11 +39,26 @@ https://github.com/user-attachments/assets/6a35e197-336f-4e86-8a68-fe2044e4f03e
 
 https://github.com/user-attachments/assets/a23de84b-1ede-4212-9f63-ac2c62f183b4
 
-### [#28](https://github.com/soen390organization/soen390frontend/issues/27): As a user, I want to see nearby points of interest, so that I can quickly select one.
+### [#27](https://github.com/soen390organization/soen390frontend/issues/27): As a user, I want to see nearby points of interest, so that I can quickly select one.
 **Links to [AT-27](https://github.com/soen390organization/soen390frontend/issues/115)**
 
 https://github.com/user-attachments/assets/18b18c56-ec62-4bbd-89e5-39d0c4af1909
 
+## Sprint 4
+
+### [#26](https://github.com/soen390organization/soen390frontend/issues/26): As a user, I want to get directions to a selected point of interest, so I can plan my trip efficiently.
+**Links to [AT-26](https://github.com/soen390organization/soen390frontend/issues/114)**
+
+https://github.com/user-attachments/assets/af52388b-30ec-4c8c-b08f-f74996c3dec7
+
+### [#13](https://github.com/soen390organization/soen390frontend/issues/13): As a user, I want to switch between walking, driving, and public transportation options, so I can choose the best route. 
+### [#14](https://github.com/soen390organization/soen390frontend/issues/14): As a user, I want to include the Concordia Shuttle Service in my route options, so I can plan my trip effectively.
+### [#15](https://github.com/soen390organization/soen390frontend/issues/15): As a user, I want to receive clear directions for travelling between SGW and Loyola, so that I can easily navigate and choose the best transportation method for my journey.
+**Links to [AT-13](https://github.com/soen390organization/soen390frontend/issues/111)**
+**Links to [AT-14](https://github.com/soen390organization/soen390frontend/issues/112)**
+**Links to [AT-15](https://github.com/soen390organization/soen390frontend/issues/113)**
+
+https://github.com/user-attachments/assets/4a7cce6e-9a92-4019-af14-2d54f4afccaa
 
 
 
