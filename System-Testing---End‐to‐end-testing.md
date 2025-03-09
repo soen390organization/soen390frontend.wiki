@@ -54,9 +54,7 @@ https://github.com/user-attachments/assets/af52388b-30ec-4c8c-b08f-f74996c3dec7
 ### [#13](https://github.com/soen390organization/soen390frontend/issues/13): As a user, I want to switch between walking, driving, and public transportation options, so I can choose the best route. 
 ### [#14](https://github.com/soen390organization/soen390frontend/issues/14): As a user, I want to include the Concordia Shuttle Service in my route options, so I can plan my trip effectively.
 ### [#15](https://github.com/soen390organization/soen390frontend/issues/15): As a user, I want to receive clear directions for travelling between SGW and Loyola, so that I can easily navigate and choose the best transportation method for my journey.
-**Links to [AT-13](https://github.com/soen390organization/soen390frontend/issues/111)**
-**Links to [AT-14](https://github.com/soen390organization/soen390frontend/issues/112)**
-**Links to [AT-15](https://github.com/soen390organization/soen390frontend/issues/113)**
+**Links to: [AT-13](https://github.com/soen390organization/soen390frontend/issues/111), [AT-14](https://github.com/soen390organization/soen390frontend/issues/112),[AT-15](https://github.com/soen390organization/soen390frontend/issues/113)**
 
 https://github.com/user-attachments/assets/4a7cce6e-9a92-4019-af14-2d54f4afccaa
 
