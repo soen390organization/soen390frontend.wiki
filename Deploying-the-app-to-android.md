@@ -48,6 +48,8 @@ Open `android/app/src/main/AndroidManifest.xml` and add:
 <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 ```
 
+![image](https://github.com/user-attachments/assets/ad065a22-47a9-4d17-816b-c6ed3fbfbfdc)
+
 ---
 
 ## Run the App
@@ -56,6 +58,8 @@ From Android Studio:
 
 - Choose a device or emulator from the toolbar
 - Click the green **Run** button
+
+![image](https://github.com/user-attachments/assets/8bb47882-daa7-47f8-82ab-16b7e6f392a2)
 
 ---
 
