@@ -59,12 +59,12 @@ From Android Studio:
 
 ---
 
-## 🔁 Rebuilding After Frontend Changes
+## Rebuilding After Frontend Changes
 
 Each time you modify your Ionic frontend:
 
 ```bash
-ionic build
+ionic build configuration=maps
 ionic cap copy 
 ionic cap sync
 ```
