@@ -22,7 +22,7 @@ Ensure the following are installed:
 
 ```bash
 npm install @capacitor/core@7.1.0 @capacitor/cli@7.1.0 @capacitor/android@7.1.0
-ionic build configuration=maps
+ionic build --configuration=maps
 ionic cap add android
 ionic cap copy
 ionic cap sync
