@@ -1,6 +1,6 @@
-# Deploying the Ionic App to Android
+# Deploying the Ionic App to Android & iOS
 
-This guide walks through deploying an Ionic app to a real Android device or emulator using Capacitor.
+This guide walks through deploying an Ionic app to a real Android/iOS device or emulator using Capacitor.
 
 ---
 
@@ -10,14 +10,14 @@ Ensure the following are installed:
 
 - Node.js & npm
 - Ionic CLI
-- Android Studio (with SDK)
+- Android Studio (with SDK) for Android deployment
 - Java JDK
-- A physical Android device with USB Debugging **or** emulator
+- A physical Android/iOS device with USB Debugging **or** emulator
+- Xcode for iOS deployment
 
 ---
 
-## Project Setup & Build
-
+## Deploying the App to Android
 ### 1. Install Capacitor & Add Android Platform
 
 ```bash
@@ -87,8 +87,33 @@ Then locate the APK in the output directory.
 
 ---
 
+## Deploying the App to iOS
+### Install CocoaPods (Mac Only)
+
+```bash
+sudo gem install cocoapods
+```
+---
+### Install Capacitor & Add iOS Platform
+```bash
+npm install @capacitor/ios@7.1.0
+ionic cap add ios
+ionic cap copy
+ionic cap sync
+```
+---
+### Open Xcode 
+
+```bash
+ionic cap open iOS
+```
+---
+### Run the app on iOS
+In Xcode:
+
+1. Select a connected device or choose a simulator from the toolbar.
+2. Click the Run button (the play icon) to build and deploy the app.
+---
 ## Tips
 
-- Always match Capacitor versions across core, CLI, and Android
----
-
+- Always match Capacitor versions across core, CLI, and Android/iOS
