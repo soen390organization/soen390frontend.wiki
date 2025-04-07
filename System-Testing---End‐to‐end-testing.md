@@ -77,11 +77,23 @@ https://github.com/user-attachments/assets/4a7cce6e-9a92-4019-af14-2d54f4afccaa
 
 **Links to: [AT-20](https://github.com/soen390organization/soen390frontend/issues/203), [AT-22](), [AT-24](https://github.com/soen390organization/soen390frontend/issues/205)**
 
+
+https://github.com/user-attachments/assets/f224f78c-2502-4ffd-a168-441d3ccfa0e7
+
+
+
 ### [#21](https://github.com/soen390organization/soen390frontend/issues/21): As a user, I want directions to indoor points of interest (washrooms, water fountains, etc.), so I can easily access key facilities.
 **Links to [AT-21](https://github.com/soen390organization/soen390frontend/issues/204)**
 
+https://github.com/user-attachments/assets/f6dd61fa-eafd-4b83-96b5-6bff62787135
+
+
+
+
 ### [#12](https://github.com/soen390organization/soen390frontend/issues/12): As a user, I want to see additional information about each building (e.g., name, departments), so I can quickly identify its purpose and find what I need. 
 **Links to [AT-12](https://github.com/soen390organization/soen390frontend/issues/202)**
+
+https://github.com/user-attachments/assets/310e6cdb-6681-4d41-b4b5-148fc934c1d6
 
 ### [#25](https://github.com/soen390organization/soen390frontend/issues/25): As a user, I want to get global directions from one building to another, whether on the same campus or across SGW and Loyola, so that I can easily navigate to my destination.
 **Links to [AT-25]()**
