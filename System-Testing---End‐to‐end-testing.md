@@ -59,5 +59,33 @@ https://github.com/user-attachments/assets/af52388b-30ec-4c8c-b08f-f74996c3dec7
 
 https://github.com/user-attachments/assets/4a7cce6e-9a92-4019-af14-2d54f4afccaa
 
+***
 
+## Sprint 5
+### [#16](https://github.com/soen390organization/soen390frontend/issues/16): As a user, I want to connect my Google Calendar, so I can access my class schedule.
+### [#17](https://github.com/soen390organization/soen390frontend/issues/17): As a user, I want to choose between multiple calendars, so I can pick the one that includes my courses. 
+### [#18](https://github.com/soen390organization/soen390frontend/issues/18): As a user, I want the app to locate my next classroom based on my upcoming class, so that I can easily find it.
+### [#19](https://github.com/soen390organization/soen390frontend/issues/19): As a user, I want directions generated to my next class, so I arrive on time.
+**Links to: [AT-16](https://github.com/soen390organization/soen390frontend/issues/200), [AT-17](https://github.com/soen390organization/soen390frontend/issues/201), [AT-18](https://github.com/soen390organization/soen390frontend/issues/239), [AT-19](https://github.com/soen390organization/soen390frontend/issues/240)**
+
+***
+
+## Sprint 6
+### [#20](https://github.com/soen390organization/soen390frontend/issues/20): As a user, I want to locate a specific room on the map, so I can find my destination indoors.
+### [#22](https://github.com/soen390organization/soen390frontend/issues/22): As a user, I want to see the shortest path to my destination indoors, so I don't waste time navigating.
+### [#24](https://github.com/soen390organization/soen390frontend/issues/24): As a user, I want to view directions for moving between floors, so I can find rooms on different levels.
+
+**Links to: [AT-20](https://github.com/soen390organization/soen390frontend/issues/203), [AT-22](), [AT-24](https://github.com/soen390organization/soen390frontend/issues/205)**
+
+### [#21](https://github.com/soen390organization/soen390frontend/issues/21): As a user, I want directions to indoor points of interest (washrooms, water fountains, etc.), so I can easily access key facilities.
+**Links to [AT-21](https://github.com/soen390organization/soen390frontend/issues/204)**
+
+### [#12](https://github.com/soen390organization/soen390frontend/issues/12): As a user, I want to see additional information about each building (e.g., name, departments), so I can quickly identify its purpose and find what I need. 
+**Links to [AT-12](https://github.com/soen390organization/soen390frontend/issues/202)**
+
+### [#25](https://github.com/soen390organization/soen390frontend/issues/25): As a user, I want to get global directions from one building to another, whether on the same campus or across SGW and Loyola, so that I can easily navigate to my destination.
+**Links to [AT-25]()**
+
+### [#23](https://github.com/soen390organization/soen390frontend/issues/23): As a user, I want to see accessible directions (elevators, ramps, etc.), so I can choose a navigation that is best fit to my accessibility needs. 
+**Links to [AT-23]()**
 
