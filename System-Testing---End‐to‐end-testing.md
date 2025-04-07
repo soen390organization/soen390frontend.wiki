@@ -68,6 +68,9 @@ https://github.com/user-attachments/assets/4a7cce6e-9a92-4019-af14-2d54f4afccaa
 ### [#19](https://github.com/soen390organization/soen390frontend/issues/19): As a user, I want directions generated to my next class, so I arrive on time.
 **Links to: [AT-16](https://github.com/soen390organization/soen390frontend/issues/200), [AT-17](https://github.com/soen390organization/soen390frontend/issues/201), [AT-18](https://github.com/soen390organization/soen390frontend/issues/239), [AT-19](https://github.com/soen390organization/soen390frontend/issues/240)**
 
+https://github.com/user-attachments/assets/55885fd4-e544-47a1-9680-afdf7b3a8047
+
+
 ***
 
 ## Sprint 6
@@ -98,6 +101,14 @@ https://github.com/user-attachments/assets/310e6cdb-6681-4d41-b4b5-148fc934c1d6
 ### [#25](https://github.com/soen390organization/soen390frontend/issues/25): As a user, I want to get global directions from one building to another, whether on the same campus or across SGW and Loyola, so that I can easily navigate to my destination.
 **Links to [AT-25]()**
 
+
+https://github.com/user-attachments/assets/f00222eb-6c6a-4af3-8fbf-500a80ede3d1
+
+
+
 ### [#23](https://github.com/soen390organization/soen390frontend/issues/23): As a user, I want to see accessible directions (elevators, ramps, etc.), so I can choose a navigation that is best fit to my accessibility needs. 
 **Links to [AT-23]()**
+
+
+https://github.com/user-attachments/assets/fd7b5d1d-2527-48ec-9d5d-ebac78ec9988
 
